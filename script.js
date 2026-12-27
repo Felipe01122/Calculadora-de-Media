@@ -11,7 +11,7 @@ function calcularMedia(){
     }
 
     const notas = [n1, n2, n3, n4]
-    let soma = 0
+    let soma = 0;
     for(let i = 0; i < notas.length; i++){
         soma  = soma + Number(notas[i])
     }
