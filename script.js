@@ -10,8 +10,12 @@ function calcularMedia(){
         return
     }
 
-    const soma = (Number(n1)) + (Number(n2)) + (Number(n3)) + (Number(n4))
-    const media = Number((soma / 4).toFixed(2));
+    const notas = [n1, n2, n3, n4]
+    let soma = 0
+    for(let i = 0; i < notas.length; i++){
+        soma  = soma + Number(notas[i])
+    }
+    const media = Number((soma / notas.length).toFixed(2));
 
 
    if(media >= 6){
